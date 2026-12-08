@@ -8,6 +8,8 @@ Writes one line (the review, in the plant's own voice) to
 import os
 
 ENTRY = (
+    # Plant's voice first: the review is a star rating with a grievance,
+    # not a human describing the plant.
     "Watered like a rumor, moved for 'better light' weekly, "
     "and still he asks why I'm dramatic. Three stars; I'm being generous."
 )
